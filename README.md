@@ -2,7 +2,7 @@
 
 ## 1. Yhdistyksen nimi ja kotipaikka
 
-Yhdistyksen nimi on Kumpula mahjong club Kuma ry ja sen kotipaikka on Helsinki.
+Yhdistyksen nimi on Kumpulan mahjong-seura Kuma ry ja sen kotipaikka on Helsinki.
 
 ## 2. Tarkoitus ja toiminnan laatu
 

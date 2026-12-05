@@ -13,7 +13,7 @@ Yhdistyksen tarkoituksena on edistää ja kehittää mahjongin harrastusta ja le
  4. harjoittaa tiedotus- ja julkaisutoimintaa
  5.toimia yhteistyössä muiden alan järjestöjen kanssa.
 
-Toimintansa tukemiseksi yhdistys voi ottaa vastaan lahjoituksia ja testamentteja, omistaa toimintaansa varten tarpeellisia kiinteistöjä sekä toimeenpanna asianmukaisen luvan saatuaan arpajaisia ja rahankeräyksiä.
+Toimintansa tukemiseksi yhdistys voi ottaa vastaan lahjoituksia ja testamentteja, omistaa toimintaansa varten tarpeellista kiinteää ja irtainta omaisuutta sekä toimeenpanna asianmukaisen luvan saatuaan arpajaisia ja rahankeräyksiä.
 
 ## 3. Jäsenet
 

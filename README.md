@@ -2,16 +2,16 @@
 
 ## 1. Yhdistyksen nimi ja kotipaikka
 
-Yhdistyksen nimi on Kumpula mahjong club ry ja sen kotipaikka on Helsinki.
+Yhdistyksen nimi on Kumpula mahjong club Kuma ry ja sen kotipaikka on Helsinki.
 
 ## 2. Tarkoitus ja toiminnan laatu
 
 Yhdistyksen tarkoituksena on edistää ja kehittää mahjongin harrastusta ja levittää mahjongin harrastusta yhdistyksen kotipaikkakunnalla. Tarkoituksensa toteuttamiseksi yhdistys voi:
- - järjestää peli-iltoja sekä koulutustilaisuuksia
- - hankkia tarvittavia välineitä
- - järjestää turnauksia tai muuta kilpailutoimintaa
- - harjoittaa tiedotus- ja julkaisutoimintaa
- - toimia yhteistyössä muiden alan järjestöjen kanssa.
+ 1. järjestää peli-iltoja sekä koulutustilaisuuksia
+ 2. hankkia tarvittavia välineitä
+ 3. järjestää turnauksia tai muuta kilpailutoimintaa
+ 4. harjoittaa tiedotus- ja julkaisutoimintaa
+ 5.toimia yhteistyössä muiden alan järjestöjen kanssa.
 
 Toimintansa tukemiseksi yhdistys voi ottaa vastaan lahjoituksia ja testamentteja, omistaa toimintaansa varten tarpeellisia kiinteistöjä sekä toimeenpanna asianmukaisen luvan saatuaan arpajaisia ja rahankeräyksiä.
 
@@ -33,7 +33,7 @@ Yhdistyksen asioita hoitaa hallitus, johon kuuluu vuosikokouksessa valitut puhee
 
 ## 7. Yhdistyksen nimen kirjoittaminen
 
-Yhdistyksen nimen kirjoittaa hallituksen puheenjohtaja, varapuheenjohtaja, sihteeri tai rahastonhoitaja, kaksi yhdessä.
+Yhdistyksen nimem kirjoittaa hallituksen puheenjohtaja, varapuheenjohtaja, sihteeri tai rahastonhoitaja, kukin yksin.
 
 ## 8. Tilikausi ja tilintarkastus
 
@@ -41,7 +41,7 @@ Yhdistyksen tilikausi on kalenterivuosi. Tilinpäätös tarvittavine asiakirjoin
 
 ## 9. Yhdistyksen kokoukset
 
-Yhdistyksen vuosikokous pidetään vuosittain hallituksen määräämänä päivänä tammi-toukokuussa. Ylimääräinen kokous pidetään, kun yhdistyksen kokous niin päättää tai kun hallitus katsoo siihen olevan aihetta tai kun vähintään kymmenesosa (1/10) yhdistyksen äänioikeutetuista jäsenistä sitä hallitukselta erityisesti ilmoitettua asiaa varten kirjallisesti vaatii. Kokous on pidettävä kolmenkymmenen vuorokauden kuluessa siitä, kun vaatimus sen pitämisestä on esitetty hallitukselle. Yhdistyksen kokouksissa on jokaisella jäsenellä yksi ääni. Yhdistyksen kokouksen päätökseksi tulee, ellei säännöissä ole toisin määrätty, se mielipide, jota on kannattanut yli puolet annetuista äänistä. Äänten mennessä tasan ratkaisee kokouksen puheenjohtajan ääni, vaaleissa kuitenkin arpa.
+Yhdistyksen vuosikokous pidetään vuosittain hallituksen määräämänä päivänä tammi-toukokuussa. Ylimääräinen kokous pidetään, kun yhdistyksen kokous niin päättää tai kun hallitus katsoo siihen olevan aihetta tai kun vähintään kymmenesosa (1/10) yhdistyksen äänioikeutetuista jäsenistä sitä hallitukselta erityisesti ilmoitettua asiaa varten kirjallisesti vaatii. Kokous on pidettävä kolmenkymmenen vuorokauden kuluessa siitä, kun vaatimus sen pitämisestä on esitetty hallitukselle. Yhdistyksen kokouksissa on jokaisella jäsenellä yksi ääni. Yhdistyksen kokoukseen voidaan osallistua hallituksen tai yhdistyksen kokouksen niin päättäessä myös tietoliikenneyhteyden tai muun teknisen apuvälineen avulla kokouksen aikana tai ennen kokousta. Yhdistyksen kokouksen päätökseksi tulee, ellei säännöissä ole toisin määrätty, se mielipide, jota on kannattanut yli puolet annetuista äänistä. Äänten mennessä tasan ratkaisee kokouksen puheenjohtajan ääni, vaaleissa kuitenkin arpa.
 
 ## 10. Yhdistyksen kokousten koollekutsuminen
 
@@ -51,15 +51,16 @@ Hallituksen on kutsuttava yhdistyksen kokoukset koolle vähintään seitsemän v
 
 Yhdistyksen vuosikokouksessa käsitellään seuraavat asiat: 
 
- - kokouksen avaus valitaan kokouksen puheenjohtaja, sihteeri, kaksi pöytäkirjantarkastajaa ja tarvittaessa kaksi ääntenlaskijaa
- - todetaan kokouksen laillisuus ja päätösvaltaisuus
- - hyväksytään kokouksen työjärjestys
- - esitetään tilinpäätös, vuosikertomus ja toiminnantarkastajien/tilintarkastajien lausunto
- - päätetään tilinpäätöksen vahvistamisesta ja vastuuvapauden myöntämisestä hallitukselle ja muille vastuuvelvollisille
- - vahvistetaan toimintasuunnitelma, tulo- ja menoarvio sekä liittymis- ja jäsenmaksun suuruus
- - valitaan hallituksen puheenjohtaja ja muut jäsenet
- - valitaan yksi tai kaksi toiminnantarkastajaa ja varatoiminnantarkastajaa taikka yksi tai kaksi tilintarkastajaa ja varatilintarkastajaa
- - käsitellään muut kokouskutsussa mainitut asiat
+ 1. kokouksen avaus
+ 2. valitaan kokouksen puheenjohtaja, sihteeri, kaksi pöytäkirjantarkastajaa ja tarvittaessa kaksi ääntenlaskijaa
+ 3. todetaan kokouksen laillisuus ja päätösvaltaisuus
+ 4. hyväksytään kokouksen työjärjestys
+ 5. esitetään tilinpäätös, vuosikertomus ja toiminnantarkastajien/tilintarkastajien lausunto
+ 6. päätetään tilinpäätöksen vahvistamisesta ja vastuuvapauden myöntämisestä hallitukselle ja muille vastuuvelvollisille
+ 7. vahvistetaan toimintasuunnitelma, tulo- ja menoarvio sekä liittymis- ja jäsenmaksun suuruus
+ 8. valitaan hallituksen puheenjohtaja ja muut jäsenet
+ 9. valitaan yksi tai kaksi toiminnantarkastajaa ja varatoiminnantarkastajaa taikka yksi tai kaksi tilintarkastajaa ja varatilintarkastajaa
+ 10. käsitellään muut kokouskutsussa mainitut asiat
 
 Mikäli yhdistyksen jäsen haluaa saada jonkin asian yhdistyksen vuosikokouksen käsiteltäväksi, on hänen ilmoitettava siitä kirjallisesti hallitukselle niin hyvissä ajoin, että asia voidaan sisällyttää kokouskutsuun.
 

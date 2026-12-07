@@ -8,6 +8,7 @@ Yhdistyksen nimi on Kumpulan mahjong-seura Kuma ry ja sen kotipaikka on Helsinki
 
 Yhdistyksen tarkoituksena on edistää ja levittää mahjongin harrastusta yhdistyksen kotipaikkakunnalla.
 Tarkoituksensa toteuttamiseksi yhdistys voi:
+
  - järjestää peli-iltoja sekä koulutustilaisuuksia
  - järjestää turnauksia tai muuta kilpailutoimintaa
  - harjoittaa tiedotus- ja julkaisutoimintaa

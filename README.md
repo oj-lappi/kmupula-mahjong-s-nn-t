@@ -3,6 +3,7 @@
 ## 1. Yhdistyksen nimi ja kotipaikka
 
 Yhdistyksen nimi on Kumpulan mahjong-seura Kuma ry ja sen kotipaikka on Helsinki.
+Yhdisty voi myös käyttää virallisen nimensä ohella epävirallista lyhennettä Kuma.
 
 ## 2. Tarkoitus ja toiminnan laatu
 
